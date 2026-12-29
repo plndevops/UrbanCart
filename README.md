@@ -92,28 +92,61 @@ The application is deployed within a custom AWS VPC using three separate layers:
 
 **Note:** The live AWS environment may not be available when the infrastructure is stopped or deleted.
 
-
 ## Project Screenshots
 
-### Application
+### Application Screenshots
 
-Screenshots of the UrbanCart application:
+**1. UrbanCart Homepage**
 
-- Homepage
-- Product catalogue
-- Shopping cart
-- Checkout confirmation
+![UrbanCart Homepage](screenshots/application/01-UrbanCart-Homepage.png)
 
-### AWS Infrastructure
+**2. Shoes Catalogue**
 
-Screenshots of the AWS deployment:
+![Shoes Page](screenshots/application/02-Shoes-Page.png)
 
-- VPC and subnet configuration
-- Route tables and gateways
-- EC2 instances
-- Security Groups
-- Application Load Balancer and target group health
-- Backend and MongoDB service status
+**3. Accessories Catalogue**
+
+![Accessories Page](screenshots/application/03-Accessories-Page.png)
+
+**4. Luggage Catalogue**
+
+![Luggage Page](screenshots/application/04-Luggages-Page.png)
+
+**5. Shopping Cart**
+
+![Shopping Cart](screenshots/application/05-Shopping-Cart.png)
+
+**6. Checkout Confirmation**
+
+![Checkout Confirmation](screenshots/application/06-Checkout-Confirmation.png)
+
+### AWS Infrastructure Screenshots
+
+**1. VPC Configuration**
+
+![UrbanCart VPC](screenshots/aws-infrastructure/07-UrbanCart-VPC.png)
+
+**2. Subnets Overview**
+
+![Subnets Overview](screenshots/aws-infrastructure/08A-UrbanCart-Subnets-Overview.png)
+
+**3. Public and Private Route Tables**
+
+![Public Route Table](screenshots/aws-infrastructure/09A-Public-Route-Table.png)
+
+**4. NAT Gateway**
+
+![NAT Gateway](screenshots/aws-infrastructure/11-NAT-Gateway.png)
+
+**5. EC2 Instances**
+
+![EC2 Instances](screenshots/aws-infrastructure/18%20%E2%80%93%20All%20EC2%20Instances%20overview.png)
+
+**6. Application Load Balancer**
+
+![Application Load Balancer](screenshots/aws-infrastructure/23%20%E2%80%93%20Application%20Load%20Balancer%20Configuration.png)
+
+For additional AWS configuration and deployment evidence, see the complete [AWS Infrastructure Screenshots folder](screenshots/aws-infrastructure/).
 
 ## Repository
 
